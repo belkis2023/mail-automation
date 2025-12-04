@@ -1,0 +1,589 @@
+=========================================================
+Starting the Email Automation Script...
+=========================================================
+
+--- Starting Email Automation Script ---
+[INFO] Fetching script settings from the 'Settings' tab...
+[INFO] Settings loaded successfully.
+[INFO] Fetching data from 'Recipients' tab...
+[INFO] Found 7 columns and 202 contacts.
+[INFO] Validating headers...
+[INFO] Headers are valid.
+[INFO] Fetching data from 'Old Members' tab...
+[INFO] Found 162 total records in 'Old Members'.
+[INFO] Script will send emails from: "ACM INSAT" <acm@insat.ucar.tn>
+--> Do you want to run in LIVE mode? (This will send to real users and update the sheet) (yes/no): yes
+
+[INFO] RUNNING IN LIVE MODE. The Google Sheet WILL be updated.
+
+--- PHASE 1: PROCESSING OLD MEMBERS ---
+Found 162 old members who need a renewal email.
+[RENEWAL] [SUCCESS] Sent renewal email to: emnahleli2004@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: mhamdid666@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: mohamednadhirdjebbi@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: emnagraja2014@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: chadhagrami1@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: haddadodelamine@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: bousnina.douaa1@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: farah.ayeb@insat.ucar.tn
+[RENEWAL] [SUCCESS] Sent renewal email to: youssefadaab@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: helmilakhder@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: medps4fr@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: aminebr463@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: yasser.chouket@insat.ucar.tn
+[RENEWAL] [SUCCESS] Sent renewal email to: hazemkhriji0@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: mohamedbacharhmissi@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: faresslimen520@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: youssefchkili04@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: mootezkachouda@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: chaabani.nur@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: t.yessine7809@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: anas.bader@insat.ucar.tn
+[RENEWAL] [SUCCESS] Sent renewal email to: dardourilouay21@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: aminkhalsi@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: loubiri34@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: amal.bahri@insat.ucar.tn
+[RENEWAL] [SUCCESS] Sent renewal email to: tasnimchaouch0@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: amineayaricontact@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: med.techno04@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: melek.gharbi1@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: adamlandolsi004@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: wolddisnep@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: maalejaym@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: bensalahmaryem27@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: iyedmdimegh@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: hibachabbouh712@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: leithengazzou@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: farah.131.frija@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: karimaboussetta76@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: ahtadocraft@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: rayensboui5@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: riadbouhamed5@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: mohannedbentaleb8@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: islembriki684@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: chouroubenhamouda@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: ahmedbenarbia15@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: benhazem.ahmedomar@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: ayari.zizou2004@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: gadhaziz5@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: mohamedaminedhibi1817@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: yenguiadem7@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: bahayahyaoui2004@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: ghaith.amdounihero@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: Kmarbenayed701@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: yasminedammak147@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: amiraelmanaa13@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: benouaghremimen@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: slimanio789@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: fahemraef1@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: maddouriferdaous@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: naderghazouini10@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: harzallahemna@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: malekazri2004@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: ferdawes.benali11@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: oumeimahelal@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: elabedmariem53@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: garbaa0602@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: yassinejemmali45@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: skandermdimagh306@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: ghassennaouar7@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: makkialoulou2005@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: yassinex1928@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: karimkahili002@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: mayssahawett2014@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: benaichtakoua@gmail.com
+[RENEWAL] [ERROR] Failed to send for medalihajamgabsi@gmail.com. Error: <HttpError 500 when requesting https://gmail.googleapis.com/gmail/v1/users/me/messages/send?alt=json returned "Internal error encountered.". Details: "[{'message': 'Internal error encountered.', 'domain': 'global', 'reason': 'backendError'}]">
+[RENEWAL] [SUCCESS] Sent renewal email to: youssefbchir159@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: medrayenkamel@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: rihemar2412@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: mehdaoui.haroun.edu@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: malekhmadi281@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: belkisghedir@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: idaniahmed72@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: yosr.kharrat12@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: allagasmii@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: ademsaidisd@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: onssassi830@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: mohamedalihosni25@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: ahmedkmiha9@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: malamelliali@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: youssefhadroug559@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: ysrbouslahi@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: ayagahaayouta@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: youssefaridhi8@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: med.amine.haouas@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: mabahej.benhassine@insat.ucar.tn
+[RENEWAL] [SUCCESS] Sent renewal email to: ourabidorra@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: fatmadoghri93@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: ziedkharrat4juin@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: jam.ahmed55@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: tayeb1920@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: kacem.mathlouthi@insat.ucar.tn
+[RENEWAL] [SUCCESS] Sent renewal email to: ranyaabderrazek@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: narimane.mezned@insat.ucar.tn
+[RENEWAL] [SUCCESS] Sent renewal email to: mehdi.bamri@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: sarrabouslama2016@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: meriem.besbes@insat.ucar.tn
+[RENEWAL] [SUCCESS] Sent renewal email to: chams.tmar@insat.ucar.tn
+[RENEWAL] [SUCCESS] Sent renewal email to: yousseffadhloun3@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: eya.benameur@insat.ucar.tn
+[RENEWAL] [SUCCESS] Sent renewal email to: daliguerfali@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: roualagha1@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: mahdibouzidi04@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: msedutent@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: omartrigui2004@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: achachaladin@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: neirez.cherni@insat.ucar.tn
+[RENEWAL] [SUCCESS] Sent renewal email to: youssefelloumi037@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: insat.ahka@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: younes.abbes@insat.ucar.tn
+[RENEWAL] [SUCCESS] Sent renewal email to: kallelyassine3@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: youssefgargouri1@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: zayenieya6@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: kouki.bediss@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: drihem.emna@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: isra.zayani@insat.ucar.tn
+[RENEWAL] [SUCCESS] Sent renewal email to: talellaarif50@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: samarbenhouidi6@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: aminhaffouz123@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: saymabou03@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: nour.mahmoud06@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: yahyadahwathi@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: hammami.yessin2004@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: wissem.mekkii99@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: sahraoui.ahmedart@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: karimfendri1@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: amrslama97@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: ahmedchabbouh2004@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: yomnabelkhiria@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: mohamedaziz.elhadjkhalifa@insat.ucar.tn
+[RENEWAL] [SUCCESS] Sent renewal email to: adamldr3@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: youssefdammak21@icloud.com
+[RENEWAL] [SUCCESS] Sent renewal email to: amani.khadraoui@insat.ucar.tn
+[RENEWAL] [SUCCESS] Sent renewal email to: ykanoun2@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: mbarekbeha67@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: maalem010@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: hedifouho@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: zeineb.benabdallah@insat.ucar.tn
+[RENEWAL] [SUCCESS] Sent renewal email to: hammami.ghaith300@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: mouadh.ounissi@insat.ucar.tn
+[RENEWAL] [SUCCESS] Sent renewal email to: abidyassi@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: alaeddinekarchoud2018@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: bayremkahna341@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: chahatahazem1@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: amenihedfi77@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: melekkanoun@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: albjaouinour@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: attiayossor@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: moetezfradi7@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: menyar24@icloud.com
+[RENEWAL] [SUCCESS] Sent renewal email to: slimnejia7@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: noussa.ines.hatira@gmail.com
+[RENEWAL] [SUCCESS] Sent renewal email to: benkhoudy@gmail.com
+
+--- PHASE 2: PROCESSING THIS YEAR'S NEW REGISTRATIONS ---
+Found 202 new registrations to process.
+    -> Generating FREE welcome email for Wassim Fkih.
+[WELCOME] [SUCCESS] Email sent to mohamedwassim.fkih@gmail.com (Row 2).
+    -> [SKIPPING] Old member 'hazemkhriji0@gmail.com' (Row 3) already received a renewal email. Marking as processed.
+    -> Generating STANDARD welcome email for Mohamed Amine Dorgham.
+[WELCOME] [SUCCESS] Email sent to mohamedamine.dorgham@insat.ucar.tn (Row 4).
+    -> Generating STANDARD welcome email for Mohamed Amin Harzallah.
+[WELCOME] [SUCCESS] Email sent to aminharzallah3@gmail.com (Row 5).
+    -> Generating STANDARD welcome email for Chedi Hammami.
+[WELCOME] [SUCCESS] Email sent to chedihammami38@gmail.com (Row 6).
+    -> Generating STANDARD welcome email for Adem Farjallah.
+[WELCOME] [SUCCESS] Email sent to ademfarjallah790@gmail.com (Row 7).
+    -> Generating STANDARD welcome email for Ouslati Mohammed Amine.
+[WELCOME] [SUCCESS] Email sent to medamineouslati85@gmail.com (Row 8).
+    -> Generating STANDARD welcome email for Rayen Ben Hsouna.
+[WELCOME] [SUCCESS] Email sent to rayenbenhsouna42@gmail.com (Row 9).
+    -> Generating STANDARD welcome email for Youssef Abichou.
+[WELCOME] [SUCCESS] Email sent to joabichou788@gmail.com (Row 10).
+    -> Generating STANDARD welcome email for Iheb Khlif.
+[WELCOME] [SUCCESS] Email sent to khlifiheb@gmail.com (Row 11).
+    -> Generating STANDARD welcome email for Amira El Manaa.
+[WELCOME] [SUCCESS] Email sent to amiraelmanaa25@gmail.com (Row 12).
+    -> [SKIPPING] Old member 'amani.khadraoui@insat.ucar.tn' (Row 13) already received a renewal email. Marking as processed.
+    -> Generating STANDARD welcome email for Ayachi Med Ali.
+[WELCOME] [SUCCESS] Email sent to ayachimedali109@gmail.com (Row 14).
+    -> [SKIPPING] Old member 'mayssahawett2014@gmail.com' (Row 15) already received a renewal email. Marking as processed.
+    -> [SKIPPING] Old member 'garbaa0602@gmail.com' (Row 16) already received a renewal email. Marking as processed.
+    -> Generating STANDARD welcome email for Amine Bejjar.
+[WELCOME] [SUCCESS] Email sent to bejjaramine@gmail.com (Row 17).
+    -> Generating STANDARD welcome email for Emna  Idoudi.
+[WELCOME] [SUCCESS] Email sent to idoudiiemnaa@gmail.com (Row 18).
+    -> Generating STANDARD welcome email for Malek Gdara.
+[WELCOME] [SUCCESS] Email sent to malekgdara6@gmail.com (Row 19).
+    -> Generating STANDARD welcome email for Fatma  Belgasmi.
+[WELCOME] [SUCCESS] Email sent to fatmabelguesmi@gmail.com (Row 20).
+    -> Generating STANDARD welcome email for Lina Chtioui.
+[WELCOME] [SUCCESS] Email sent to lina.chtioui01@gmail.com (Row 21).
+    -> Generating STANDARD welcome email for Karim Joudi.
+[WELCOME] [SUCCESS] Email sent to karimjoudi26@gmail.com (Row 22).
+    -> [SKIPPING] Old member 'maalejaym@gmail.com' (Row 23) already received a renewal email. Marking as processed.
+    -> Generating STANDARD welcome email for Nour Bouali.
+[WELCOME] [SUCCESS] Email sent to vevyxx123@gmail.com (Row 24).
+    -> Generating STANDARD welcome email for Yousfi Maha.
+[WELCOME] [SUCCESS] Email sent to mahayousf@gmail.com (Row 25).
+    -> Generating STANDARD welcome email for Nourelhouda Zaafrane.
+[WELCOME] [SUCCESS] Email sent to zaafranenourelhouda01@gmail.com (Row 26).
+    -> Generating STANDARD welcome email for Ines Helal.
+[WELCOME] [SUCCESS] Email sent to ineshelal.2006@gmail.com (Row 27).
+    -> Generating STANDARD welcome email for Roua Gabsi.
+[WELCOME] [SUCCESS] Email sent to rouagabsi@icloud.com (Row 28).
+    -> Generating STANDARD welcome email for Loua Klai.
+[WELCOME] [SUCCESS] Email sent to louaklai98@gmail.com (Row 29).
+    -> Generating STANDARD welcome email for May  Abdallah .
+[WELCOME] [SUCCESS] Email sent to mayabdalk@gmail.com (Row 30).
+    -> Generating STANDARD welcome email for Eya Fetni.
+[WELCOME] [SUCCESS] Email sent to eyafetni60@gmail.com (Row 31).
+    -> Generating STANDARD welcome email for Mounib Bedhief.
+[WELCOME] [SUCCESS] Email sent to mounibmanou11@gmail.com (Row 32).
+    -> Generating STANDARD welcome email for Chahd Sghaier.
+[WELCOME] [SUCCESS] Email sent to sghaierchahd9@gmail.com (Row 33).
+    -> Generating STANDARD welcome email for Aziz Tlili.
+[WELCOME] [SUCCESS] Email sent to mohamedaziztlili08@gmail.com (Row 34).
+    -> Generating STANDARD welcome email for Mariam Neffeti.
+[WELCOME] [SUCCESS] Email sent to neffetimeriem@gmail.com (Row 35).
+    -> Generating STANDARD welcome email for Ons Ben Rached.
+[WELCOME] [SUCCESS] Email sent to onsbenrached333@gmail.com (Row 36).
+    -> Generating STANDARD welcome email for Adem Yengui.
+[WELCOME] [SUCCESS] Email sent to yenguiadem31@gmail.com (Row 37).
+    -> Generating STANDARD welcome email for Jebari Mohamedamine.
+[WELCOME] [SUCCESS] Email sent to mohamedamine.jebari@insat.ucar.tn (Row 38).
+    -> Generating STANDARD welcome email for Seif Eddine Koubaa.
+[WELCOME] [SUCCESS] Email sent to skeggo17@gmail.com (Row 39).
+    -> Generating STANDARD welcome email for Ahmed Derbel.
+[WELCOME] [SUCCESS] Email sent to ahmed.derbel5648@gmail.com (Row 40).
+    -> Generating STANDARD welcome email for Nawres Sayhi.
+[WELCOME] [SUCCESS] Email sent to nawressayhi@gmail.com (Row 41).
+    -> Generating STANDARD welcome email for Yassin Amri.
+[WELCOME] [SUCCESS] Email sent to yassintargot@gmail.com (Row 42).
+    -> Generating STANDARD welcome email for Akram Zaabi.
+[WELCOME] [SUCCESS] Email sent to akramzaabi7@gmail.com (Row 43).
+    -> Generating STANDARD welcome email for Yassine  Saadaoui.
+[WELCOME] [SUCCESS] Email sent to saadaouiy51@gmail.com (Row 44).
+    -> Generating STANDARD welcome email for Ahmed Louay Elkamel.
+[WELCOME] [SUCCESS] Email sent to elkamellouay07@gmail.com (Row 45).
+
+[INFO] Completed a batch. Pausing for 30 seconds...
+[INFO] Resuming...
+
+    -> Generating STANDARD welcome email for Ahmed Laabar .
+[WELCOME] [SUCCESS] Email sent to ahmdlaabar@gmail.com (Row 46).
+    -> [SKIPPING] Old member 'fahemraef1@gmail.com' (Row 47) already received a renewal email. Marking as processed.
+    -> Generating STANDARD welcome email for Ines Mtibaa.
+[WELCOME] [SUCCESS] Email sent to ines.mtibaa@insat.ucar.tn (Row 48).
+    -> [SKIPPING] Old member 'ferdawes.benali11@gmail.com' (Row 49) already received a renewal email. Marking as processed.
+    -> Generating STANDARD welcome email for Mohamed Ali Frifita.
+[WELCOME] [SUCCESS] Email sent to mohamefrifita446@gmail.com (Row 50).
+    -> Generating STANDARD welcome email for Laith  Hamada.
+[WELCOME] [SUCCESS] Email sent to laithou123@gmail.com (Row 51).
+    -> [SKIPPING] Old member 'benhazem.ahmedomar@gmail.com' (Row 52) already received a renewal email. Marking as processed.
+    -> Generating STANDARD welcome email for Talel  Zighni .
+[WELCOME] [SUCCESS] Email sent to talelzigni24@gmail.com (Row 53).
+    -> Generating STANDARD welcome email for Eya Zemzemi .
+[WELCOME] [SUCCESS] Email sent to zemzemieya90@gmail.com (Row 54).
+    -> Generating STANDARD welcome email for Wala Znagui.
+[WELCOME] [SUCCESS] Email sent to znaguiwala4@gmail.com (Row 55).
+    -> Generating STANDARD welcome email for Raslen Moussa.
+[WELCOME] [SUCCESS] Email sent to raslenmoussa24@gmail.com (Row 56).
+    -> [SKIPPING] Old member 'mohannedbentaleb8@gmail.com' (Row 57) already received a renewal email. Marking as processed.
+    -> Generating STANDARD welcome email for Yassine Trabelsi.
+[WELCOME] [SUCCESS] Email sent to trabelsi.yassine.work@gmail.com (Row 58).
+    -> Generating STANDARD welcome email for Arcelen  Oussaden.
+[WELCOME] [SUCCESS] Email sent to arcelenousaden1@gmail.com (Row 59).
+    -> Generating STANDARD welcome email for  Bargouth  Eya.
+[WELCOME] [SUCCESS] Email sent to eya.bargouth@gmail.com (Row 60).
+    -> Generating STANDARD welcome email for Mohamed Rayen Srasra.
+[WELCOME] [SUCCESS] Email sent to rayensrasra20@gmail.com (Row 61).
+    -> Generating STANDARD welcome email for Wissem Mekki.
+[WELCOME] [SUCCESS] Email sent to wwissem.mekkii99@gmail.com (Row 62).
+    -> [SKIPPING] Old member 'mohamednadhirdjebbi@gmail.com' (Row 63) already received a renewal email. Marking as processed.
+    -> Generating STANDARD welcome email for Mohamed Amine Aouame.
+[WELCOME] [SUCCESS] Email sent to aouame444@gmail.com (Row 64).
+    -> [SKIPPING] Old member 'mootezkachouda@gmail.com' (Row 65) already received a renewal email. Marking as processed.
+    -> Generating STANDARD welcome email for Abdelhafidh Jlali.
+[WELCOME] [SUCCESS] Email sent to hafaa2017@gmail.com (Row 66).
+    -> Generating STANDARD welcome email for Houda Jardak.
+[WELCOME] [SUCCESS] Email sent to jardakhouda@gmail.con (Row 67).
+    -> Generating STANDARD welcome email for Ahmed Aribi.
+[WELCOME] [SUCCESS] Email sent to aribi.ahmed@outlook.com (Row 68).
+    -> Generating STANDARD welcome email for Yazid Laifi.
+[WELCOME] [SUCCESS] Email sent to laifi.yazid@outlook.com (Row 69).
+    -> Generating STANDARD welcome email for Hamadi Abdelkader.
+[WELCOME] [SUCCESS] Email sent to midouabdelkader0@gmail.com (Row 70).
+    -> Generating STANDARD welcome email for Yassine Rejeb.
+[WELCOME] [SUCCESS] Email sent to rejebyassine04@gmail.com (Row 71).
+    -> Generating STANDARD welcome email for Emna Ben Abbes.
+[WELCOME] [SUCCESS] Email sent to emnabenabbes19@gmail.com (Row 72).
+    -> Generating STANDARD welcome email for Rawen Jabeur.
+[WELCOME] [SUCCESS] Email sent to rawenjabeur41@gmail.com (Row 73).
+    -> Generating STANDARD welcome email for Aza Kachbouri.
+[WELCOME] [SUCCESS] Email sent to kachbouriazza@gmail.com (Row 74).
+    -> [SKIPPING] Old member 'oumeimahelal@gmail.com' (Row 75) already received a renewal email. Marking as processed.
+    -> Generating STANDARD welcome email for Mouhib Jlali.
+[WELCOME] [SUCCESS] Email sent to jlamouhib@gmail.com (Row 76).
+    -> Generating STANDARD welcome email for Yassine Nciri.
+[WELCOME] [SUCCESS] Email sent to yassinenciri00@gmail.com (Row 77).
+    -> Generating STANDARD welcome email for Absi  Yassine.
+[WELCOME] [SUCCESS] Email sent to absiyassine123ab@gmail.com (Row 78).
+    -> Generating STANDARD welcome email for Fida Ghanmi.
+[WELCOME] [SUCCESS] Email sent to fidaghanmi03@gmail.com (Row 79).
+    -> Generating STANDARD welcome email for Jed Jmili.
+[WELCOME] [SUCCESS] Email sent to jed.jemili@insat.ucar.tn (Row 80).
+    -> [SKIPPING] Old member 'bahayahyaoui2004@gmail.com' (Row 81) already received a renewal email. Marking as processed.
+    -> Generating STANDARD welcome email for Chahd Zaafouri.
+[WELCOME] [SUCCESS] Email sent to zaafourichahd48@gmail.com (Row 82).
+    -> Generating STANDARD welcome email for Mohamed Aziz  Jribi.
+[WELCOME] [SUCCESS] Email sent to jribimohamed24@gmail.com (Row 83).
+    -> Generating STANDARD welcome email for Mohamed Say.
+[WELCOME] [SUCCESS] Email sent to msay12765@gmail.com (Row 84).
+    -> Generating STANDARD welcome email for Nermine Ben Salah.
+[WELCOME] [SUCCESS] Email sent to nermine.bensalah@insat.ucar.tn (Row 85).
+    -> Generating STANDARD welcome email for Elyes Mlawah.
+[WELCOME] [SUCCESS] Email sent to mlawahelyes2003@gmail.com (Row 86).
+    -> Generating STANDARD welcome email for Raed Jani.
+[WELCOME] [SUCCESS] Email sent to raed.5jani@gmail.com (Row 87).
+    -> Generating STANDARD welcome email for Malek  Ben Dalloula .
+[WELCOME] [SUCCESS] Email sent to malekbendalloula@gmail.com (Row 88).
+    -> Generating STANDARD welcome email for Ranim Dhaouadi.
+[WELCOME] [SUCCESS] Email sent to ranimdhaouadi668@gmail.com (Row 89).
+    -> Generating STANDARD welcome email for Moemen Bjeoui.
+[WELCOME] [SUCCESS] Email sent to moemenbjeoui@gmail.comcom (Row 90).
+    -> Generating STANDARD welcome email for Youssef  Akremi.
+[WELCOME] [SUCCESS] Email sent to youssef.akremi05@gmail.com (Row 91).
+    -> Generating STANDARD welcome email for Hakim Ben Slama.
+[WELCOME] [SUCCESS] Email sent to benslamahakim2@gmail.com (Row 92).
+    -> Generating STANDARD welcome email for Ammous Mohamed.
+[WELCOME] [SUCCESS] Email sent to ammousmohamed709@gmail.com (Row 93).
+    -> Generating STANDARD welcome email for Feriel Elloumi.
+[WELCOME] [SUCCESS] Email sent to fefefelelelefefe@gmail.com (Row 94).
+    -> [SKIPPING] Old member 'elabedmariem53@gmail.com' (Row 95) already received a renewal email. Marking as processed.
+    -> Generating STANDARD welcome email for Meriem Ben Aziza.
+[WELCOME] [SUCCESS] Email sent to meriembenaziza030@gmail.com (Row 96).
+    -> Generating STANDARD welcome email for Zahi Mohamed Ahmed.
+[WELCOME] [SUCCESS] Email sent to zahimohamedahmed@gmail.com (Row 97).
+    -> Generating STANDARD welcome email for Nour  Zehy.
+[WELCOME] [SUCCESS] Email sent to zehynour@gmail.com (Row 98).
+    -> Generating STANDARD welcome email for Souhe Sendesni.
+[WELCOME] [SUCCESS] Email sent to sendesnisouha51@gmail.com (Row 99).
+    -> Generating STANDARD welcome email for Sahar Tabarki.
+[WELCOME] [SUCCESS] Email sent to sahouratabarki@gmail.com (Row 100).
+    -> Generating STANDARD welcome email for Fatma Bouchlaghem.
+[WELCOME] [SUCCESS] Email sent to fatmabouchlaghem04@gmail.com (Row 101).
+    -> Generating STANDARD welcome email for Taanime Missaoui .
+[WELCOME] [SUCCESS] Email sent to tasnim.missaoui2301@gmail.com (Row 102).
+    -> Generating STANDARD welcome email for Touati Mohamed Moenes.
+[WELCOME] [SUCCESS] Email sent to moenestouati0@gmail.com (Row 103).
+    -> Generating STANDARD welcome email for Majed Jawher .
+[WELCOME] [SUCCESS] Email sent to jawhermajed54@gmail.com (Row 104).
+
+[INFO] Completed a batch. Pausing for 30 seconds...
+[INFO] Resuming...
+
+    -> Generating STANDARD welcome email for Aymrn Klai.
+[WELCOME] [SUCCESS] Email sent to klay.aymen.1919@gmail.com (Row 105).
+    -> Generating STANDARD welcome email for Fadi Hammadi.
+[WELCOME] [SUCCESS] Email sent to fadihammadi132@gmail.com (Row 106).
+    -> Generating STANDARD welcome email for Imen Ben Ouaghrem.
+[WELCOME] [SUCCESS] Email sent to benouaghremimen1@gmail.com (Row 107).
+    -> Generating STANDARD welcome email for Yossr Mirichkou.
+[WELCOME] [SUCCESS] Email sent to mirichkouy@gmail.com (Row 108).
+    -> Generating STANDARD welcome email for Nour Haouemi.
+[WELCOME] [SUCCESS] Email sent to nourhaouemi.cpm@gmail.com (Row 109).
+    -> Generating STANDARD welcome email for Ranim Mrabet.
+[WELCOME] [SUCCESS] Email sent to ranimmrabet714@gmail.com (Row 110).
+    -> Generating STANDARD welcome email for Souhayl Haddar.
+[WELCOME] [SUCCESS] Email sent to haddarsouhayl@gmail.com (Row 111).
+    -> Generating STANDARD welcome email for Wejden Ben Salah.
+[WELCOME] [SUCCESS] Email sent to wejdenbensalah404@gmail.com (Row 112).
+    -> Generating STANDARD welcome email for Meskine Marwane.
+[WELCOME] [SUCCESS] Email sent to meskinmarwan12@gmail.com (Row 113).
+    -> [SKIPPING] Old member 'mbarekbeha67@gmail.com' (Row 114) already received a renewal email. Marking as processed.
+    -> Generating STANDARD welcome email for Mohamed Khalil Charradi.
+[WELCOME] [SUCCESS] Email sent to mohamedkhalilcharradi@gmail.com (Row 115).
+    -> Generating STANDARD welcome email for Yassine Ben Hamadou.
+[WELCOME] [SUCCESS] Email sent to yassinebenhamadou2006@gmail.com (Row 116).
+    -> Generating STANDARD welcome email for Roujayn Bettaieb.
+[WELCOME] [SUCCESS] Email sent to bettaieb.roujayn@gmail.com (Row 117).
+    -> Generating STANDARD welcome email for Mohamed Rayen  Guidara.
+[WELCOME] [SUCCESS] Email sent to rayenguidara@gmail.com (Row 118).
+    -> Generating STANDARD welcome email for Oussema Chatti.
+[WELCOME] [SUCCESS] Email sent to chattioussema6@gmail.com (Row 119).
+    -> Generating STANDARD welcome email for Mohamed Bouchekoua.
+[WELCOME] [SUCCESS] Email sent to medbouchekoua3@gmail.com (Row 120).
+    -> Generating STANDARD welcome email for Eslem Assidi.
+[WELCOME] [SUCCESS] Email sent to solasnowy@gmail.com (Row 121).
+    -> Generating STANDARD welcome email for Halim Touati.
+[WELCOME] [SUCCESS] Email sent to halimtouati49@gmail.com (Row 122).
+    -> Generating STANDARD welcome email for Kmar Ben Ayed.
+[WELCOME] [SUCCESS] Email sent to kmarbenayed701@gmail.com (Row 123).
+    -> Generating STANDARD welcome email for Elyes Kacem.
+[WELCOME] [SUCCESS] Email sent to elyes.kacem.2006@gmail.com (Row 124).
+    -> [SKIPPING] Old member 'chouroubenhamouda@gmail.com' (Row 125) already received a renewal email. Marking as processed.
+    -> Generating STANDARD welcome email for Sarra Lamloum .
+[WELCOME] [SUCCESS] Email sent to sarra.lamloum2017@gmail.com (Row 126).
+    -> Generating STANDARD welcome email for Bahloul Khaled96909349.
+[WELCOME] [SUCCESS] Email sent to khaledbahloul009@gmail.com (Row 127).
+    -> Generating STANDARD welcome email for Otay Mohamed.
+[WELCOME] [SUCCESS] Email sent to mohamedoutay80@gmail.com (Row 128).
+    -> Generating STANDARD welcome email for Zeineb Triki.
+[WELCOME] [SUCCESS] Email sent to trikizaineb5@gmail.com (Row 129).
+    -> Generating STANDARD welcome email for Bochra Hammami.
+[WELCOME] [SUCCESS] Email sent to hammamibochra64@gmail.com (Row 130).
+    -> Generating STANDARD welcome email for Mlaouhi Akrem.
+[WELCOME] [SUCCESS] Email sent to akremmlaouhi86@gmail.com (Row 131).
+    -> Generating STANDARD welcome email for Emna Awadi .
+[WELCOME] [SUCCESS] Email sent to emnaawadi750@gmail.com (Row 132).
+    -> Generating STANDARD welcome email for Ahmed Ben Slama.
+[WELCOME] [SUCCESS] Email sent to slamaahmedben@gmail.com (Row 133).
+    -> Generating STANDARD welcome email for Maram Belgacem.
+[WELCOME] [SUCCESS] Email sent to belgacem.marima2019@gmail.com (Row 134).
+    -> Generating STANDARD welcome email for Mohamed Raslen  Amdouni .
+[WELCOME] [SUCCESS] Email sent to medraslen2003@gmail.com (Row 135).
+    -> [SKIPPING] Old member 'allagasmii@gmail.com' (Row 136) already received a renewal email. Marking as processed.
+    -> Generating STANDARD welcome email for Hamza Ghandri.
+[WELCOME] [SUCCESS] Email sent to ghandri2006@gmail.com (Row 137).
+    -> [SKIPPING] Old member 'talellaarif50@gmail.com' (Row 138) already received a renewal email. Marking as processed.
+    -> Generating STANDARD welcome email for Mahdi Elloumi .
+[WELCOME] [SUCCESS] Email sent to mahdielloumi20@gmail.com (Row 139).
+    -> Generating STANDARD welcome email for Meriam Aissa.
+[WELCOME] [SUCCESS] Email sent to meriamaissa8@gmail.com (Row 140).
+    -> Generating STANDARD welcome email for Ahmed Benhammel.
+[WELCOME] [SUCCESS] Email sent to dhiaabenhammel@gmail.com (Row 141).
+    -> Generating STANDARD welcome email for Ali Feki.
+[WELCOME] [SUCCESS] Email sent to ali.feki21@gmail.com (Row 142).
+    -> Generating FREE welcome email for Chebbi Karim.
+[WELCOME] [SUCCESS] Email sent to mkarim.chebbi@gmail.com (Row 143).
+    -> Generating STANDARD welcome email for Amal Torjmen.
+[WELCOME] [SUCCESS] Email sent to amaltorjmen29@gmail.com (Row 144).
+    -> [SKIPPING] Old member 'ahmedbenarbia15@gmail.com' (Row 145) already received a renewal email. Marking as processed.
+    -> Generating STANDARD welcome email for محمد إياد بالناجي.
+[WELCOME] [SUCCESS] Email sent to iyedbenneji19@gmail.com (Row 146).
+    -> Generating STANDARD welcome email for Tesnime Jamali.
+[WELCOME] [SUCCESS] Email sent to tesnime.jamali@gmail.com (Row 147).
+    -> Generating STANDARD welcome email for Alaa Eddine Fadhel.
+[WELCOME] [SUCCESS] Email sent to alaaeddine2fadhel@gmail.com (Row 148).
+    -> Generating STANDARD welcome email for Youssef Feki.
+[WELCOME] [SUCCESS] Email sent to fkiyoussef8@gmail.com (Row 149).
+    -> Generating STANDARD welcome email for Nawres Bejawi.
+[WELCOME] [SUCCESS] Email sent to nawres.bejawi@etudiant-fst.utm.tn (Row 150).
+    -> Generating STANDARD welcome email for Khalil Romdhani.
+[WELCOME] [SUCCESS] Email sent to romdhanikhalil13@gmail.com (Row 151).
+    -> [SKIPPING] Old member 'msedutent@gmail.com' (Row 152) already received a renewal email. Marking as processed.
+    -> Generating STANDARD welcome email for Samira Ben Gara Ali.
+[WELCOME] [SUCCESS] Email sent to bengaraalisamira@gmail.com (Row 153).
+    -> Generating STANDARD welcome email for Alaa Guizani.
+[WELCOME] [SUCCESS] Email sent to alaguizani62@gmail.com (Row 154).
+    -> Generating STANDARD welcome email for Slama Amr.
+[WELCOME] [SUCCESS] Email sent to amrdroidcommunity@gmail.com (Row 155).
+    -> [SKIPPING] Old member 'amal.bahri@insat.ucar.tn' (Row 156) already received a renewal email. Marking as processed.
+    -> [SKIPPING] Old member 'ysrbouslahi@gmail.com' (Row 157) already received a renewal email. Marking as processed.
+    -> Generating STANDARD welcome email for Mohamed Amin Haffouz.
+[WELCOME] [SUCCESS] Email sent to mohamedamin.haffouz@insat.ucar.tn (Row 158).
+    -> Generating STANDARD welcome email for Youssef Ben Driss.
+[WELCOME] [SUCCESS] Email sent to youssefbendrissybd@gmail.com (Row 159).
+    -> Generating STANDARD welcome email for Sadok Haloui.
+[WELCOME] [SUCCESS] Email sent to sdk.haloui@gmail.com (Row 160).
+    -> Generating STANDARD welcome email for Noussaiba Ben Salem.
+[WELCOME] [SUCCESS] Email sent to bensalemnoussaiba@gmail.com (Row 161).
+    -> Generating STANDARD welcome email for Yassine Ammous.
+[WELCOME] [SUCCESS] Email sent to ammous.y147@gmail.com (Row 162).
+
+[INFO] Completed a batch. Pausing for 30 seconds...
+[INFO] Resuming...
+
+    -> Generating STANDARD welcome email for Amen Allah Jendoubi.
+[WELCOME] [SUCCESS] Email sent to amanallah.jendoubi@gmail.com (Row 163).
+    -> Generating STANDARD welcome email for Jihen Somai.
+[WELCOME] [SUCCESS] Email sent to jihensomai82@gmail.com (Row 164).
+    -> Generating STANDARD welcome email for Mohamed Ali  Benbelghith .
+[WELCOME] [SUCCESS] Email sent to mohamedali019b@gmail.com (Row 165).
+    -> [SKIPPING] Old member 'loubiri34@gmail.com' (Row 166) already received a renewal email. Marking as processed.
+    -> Generating STANDARD welcome email for Mayssam Ben Aissa.
+[WELCOME] [SUCCESS] Email sent to aissamayssam143@gmail.com (Row 167).
+    -> Generating STANDARD welcome email for Kallel Mohamed Amine.
+[WELCOME] [SUCCESS] Email sent to mohamkallel@gmail.com (Row 168).
+    -> Generating STANDARD welcome email for Youssef Bra.
+[WELCOME] [SUCCESS] Email sent to youssefbra03@gmail.com (Row 169).
+    -> Generating STANDARD welcome email for Amine Brahim.
+[WELCOME] [SUCCESS] Email sent to amine.brahim@insat.ucar.tn (Row 170).
+    -> Generating STANDARD welcome email for Oussama Baccara.
+[WELCOME] [SUCCESS] Email sent to oussamabaccara05@gmail.com (Row 171).
+    -> Generating STANDARD welcome email for Zeineb  Ben Ayed.
+[WELCOME] [SUCCESS] Email sent to zeineb.bn.ayed@gmail.com (Row 172).
+    -> Generating FREE welcome email for Hana  Nayet Yahia .
+[WELCOME] [SUCCESS] Email sent to henenayetyahia@gmail.com (Row 173).
+    -> Generating STANDARD welcome email for Nour Asfour.
+[WELCOME] [SUCCESS] Email sent to nourasfournabeul@gmail.com (Row 174).
+    -> Generating STANDARD welcome email for Yecin Ouertani.
+[WELCOME] [SUCCESS] Email sent to titiouarteni@gmail.com (Row 175).
+    -> Generating STANDARD welcome email for Youssef Eladab.
+[WELCOME] [SUCCESS] Email sent to youssefladeb@gmail.com (Row 176).
+    -> Generating STANDARD welcome email for Yasmine Amouri.
+[WELCOME] [SUCCESS] Email sent to amouriyasmine3@gmail.com (Row 177).
+    -> [SKIPPING] Old member 'yassinejemmali45@gmail.com' (Row 178) already received a renewal email. Marking as processed.
+    -> Generating STANDARD welcome email for Badis Bouali.
+[WELCOME] [SUCCESS] Email sent to badis00bouali@gmail.com (Row 179).
+    -> Generating STANDARD welcome email for Omar Boufaied.
+[WELCOME] [SUCCESS] Email sent to boufaiedomar3@gmail.com (Row 180).
+    -> Generating STANDARD welcome email for Nour Chachia.
+[WELCOME] [SUCCESS] Email sent to nourchachia09@gmail.com (Row 181).
+    -> Generating STANDARD welcome email for Adem Arafet Hamdi.
+[WELCOME] [SUCCESS] Email sent to ademarafet1@gmail.com (Row 182).
+    -> Generating STANDARD welcome email for Issra Maatoug.
+[WELCOME] [SUCCESS] Email sent to issramaatoug05@gmail.com (Row 183).
+    -> Generating STANDARD welcome email for Mohamed Dhia  Neji.
+[WELCOME] [SUCCESS] Email sent to nmohameddhia@gmail.com (Row 184).
+    -> Generating STANDARD welcome email for Emna Graja.
+[WELCOME] [SUCCESS] Email sent to emna.graja@insat.ucar.tn (Row 185).
+    -> Generating STANDARD welcome email for Rayen  Nasraoui .
+[WELCOME] [SUCCESS] Email sent to rayen.nasraoui7@gmail.com (Row 186).
+    -> [SKIPPING] Old member 'onssassi830@gmail.com' (Row 187) already received a renewal email. Marking as processed.
+    -> Generating STANDARD welcome email for Rihab  Zemni .
+[WELCOME] [SUCCESS] Email sent to rihab.zemni@insat.ucar.tn (Row 188).
+    -> Generating STANDARD welcome email for Khadija Ben Taleb .
+[WELCOME] [SUCCESS] Email sent to khadijabentalebfc@gmail.com (Row 189).
+    -> Generating STANDARD welcome email for Yasmine Bouziri .
+[WELCOME] [SUCCESS] Email sent to ysbouziri@gmail.com (Row 190).
+    -> Generating STANDARD welcome email for  Nouha Jedidi.
+[WELCOME] [SUCCESS] Email sent to nouhejdidi4@gmail.com (Row 191).
+    -> Generating STANDARD welcome email for Ranim Hamrouni.
+[WELCOME] [SUCCESS] Email sent to ranimhamrouni@gmail.com (Row 192).
+    -> Generating STANDARD welcome email for Adem Aloui.
+[WELCOME] [SUCCESS] Email sent to ademahla1@gmail.com (Row 193).
+    -> Generating STANDARD welcome email for Aziz Sayadi.
+[WELCOME] [SUCCESS] Email sent to sayadiaziz624@gmail.com (Row 194).
+    -> [SKIPPING] Old member 'ahmedchabbouh2004@gmail.com' (Row 195) already received a renewal email. Marking as processed.
+    -> Generating STANDARD welcome email for Aziz Derbel.
+[WELCOME] [SUCCESS] Email sent to derbelaziz5@hmail.com (Row 196).
+    -> Generating STANDARD welcome email for Ali Gammoudi.
+[WELCOME] [SUCCESS] Email sent to aligammoudi329@gmail.com (Row 197).
+    -> Generating STANDARD welcome email for Yosr  Dhouibi .
+[WELCOME] [SUCCESS] Email sent to yosrdhouibi@icloud.com (Row 198).
+    -> Generating STANDARD welcome email for Lahmer Ahmed Jesser.
+[WELCOME] [SUCCESS] Email sent to Ahmed.jesser.lahmer@gmail.com (Row 199).
+    -> Generating STANDARD welcome email for Ranime  Elkebir.
+[WELCOME] [SUCCESS] Email sent to ranimeelkebirr@gmail.com (Row 200).
+    -> Generating STANDARD welcome email for Malak  Alouane.
+[WELCOME] [SUCCESS] Email sent to malakalouane2006@gmail.com (Row 201).
+    -> Generating STANDARD welcome email for Ismail Koubaa.
+[WELCOME] [SUCCESS] Email sent to ismail.koubaa11102005@gmail.com (Row 202).
+    -> Generating STANDARD welcome email for Anas Bougrine.
+[WELCOME] [SUCCESS] Email sent to anasbougrine63@gmail.com (Row 203).
+
+[INFO] Applying all status updates to both sheets in a single batch...
+[INFO] Sheet updated successfully.
+
+--- Run Complete ---
+Summary: Processed a total of 337 emails.
+
+=========================================================
+Script has finished.
+=========================================================
+Please review the output above for any errors.
+You can now close this window.
+
+Press any key to continue . . .
